@@ -1,0 +1,10 @@
+# valft_seed_merge_perfold_z_0712 (stage-1, дообучение на val)
+# собрано render_training_log.py из provenance/M2CFv3_ValFT_3seed/forecast_manifest.json
+# sha256 отчета a916fdc79beeae7590b40fa29f7e8192a2af0c6320a447ce317d6d9eed3a5ff5
+# это не вывод консоли при обучении: только поля отчета в текстовом виде
+
+stage=val_oof strict_user_oof=True outer_folds=[{'excluded': [0], 'fit_folds': [1, 2, 3, 4], 'disjoint_users': True, 'used_pl': False}, {'excluded': [1], 'fit_folds': [0, 2, 3, 4], 'disjoint_users': True, 'used_pl': False}, {'excluded': [2], 'fit_folds': [0, 1, 3, 4], 'disjoint_users': True, 'used_pl': False}, {'excluded': [3], 'fit_folds': [0, 1, 2, 4], 'disjoint_users': True, 'used_pl': False}, {'excluded': [4], 'fit_folds': [0, 1, 2, 3], 'disjoint_users': True, 'used_pl': False}] training_updates_on_val=10409 val_labels_used_in_pipeline=4169913 val_aggregation=feed_z_per_seed_then_seed_mean test_aggregation=mixed_per_fold_z_and_seed_z_then_seed_mean fold_sha256=2d0bba8eb89d6b18dbb46797f6b63bb778bcc5d29f46b012cda989a11cf11c26
+
+valft-seed51512: training_updates_on_val=3814 val_label_rows=1389971 test_mode=test_scores_seed_z manifest_sha256=c619180bae6f7419978fbad9683b374ed4bfe38f7d8cdc2c3fbed34ba4c55a16
+valft-seed51513: training_updates_on_val=3146 val_label_rows=1389971 test_mode=per_fold_z_npz manifest_sha256=78484f9325af8f696939dd3c47b94b851ce8534013494278e4c3623f97a8f6b6
+valft-seed51514: training_updates_on_val=3449 val_label_rows=1389971 test_mode=per_fold_z_npz manifest_sha256=ddc6454ab0e82622fa05105efb8c725dc909a38c4f5caef418e5e159061b1738

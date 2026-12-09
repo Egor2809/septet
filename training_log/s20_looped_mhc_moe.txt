@@ -1,0 +1,66 @@
+# s20_looped_mhc_moe_ranker.py (stage-2), device=cuda
+# собрано render_training_log.py из provenance/Gen3_CLEAN_s20/s20_ranker_report.json
+# sha256 отчета 5beb82bf499860b59a9d2ab1dba67bbdbfcc9ace6717662f666a5a8502984c0e
+# это не вывод консоли при обучении: только поля отчета в текстовом виде
+
+fold 0: excluded=[0] fit_folds=[1, 2, 3, 4] fit_feeds=8805 watch_feeds=2201 held_feeds=3396 optimizer_steps=2936 seconds=670.15
+  seed 101: epochs_run=8 best_epoch=4 best_watch_ndcg=0.406071 optimizer_steps=2936
+    epoch=1 train_loss=2.09561 listnet_kl=3.50721 lambda_ndcg10=0.6841 watch_loop_ndcg=[0.403803, 0.404277, 0.403734] watch_ndcg=0.403734 alpha=0.2144 anchor_scale=0.83174 lr=0.000468093 seconds=56.29
+    epoch=2 train_loss=2.08323 listnet_kl=3.50055 lambda_ndcg10=0.666523 watch_loop_ndcg=[0.404991, 0.405558, 0.405942] watch_ndcg=0.405942 alpha=0.20729 anchor_scale=0.81652 lr=0.000875078 seconds=51.45
+    epoch=3 train_loss=2.07932 listnet_kl=3.49829 lambda_ndcg10=0.660516 watch_loop_ndcg=[0.405053, 0.405095, 0.404312] watch_ndcg=0.404312 alpha=0.19525 anchor_scale=0.79349 lr=0.00119982 seconds=51.34
+    epoch=4 train_loss=2.06929 listnet_kl=3.48886 lambda_ndcg10=0.649584 watch_loop_ndcg=[0.406103, 0.406153, 0.406071] watch_ndcg=0.406071 alpha=0.19393 anchor_scale=0.78059 lr=0.00119364 seconds=54.39
+    epoch=5 train_loss=2.05737 listnet_kl=3.47505 lambda_ndcg10=0.639766 watch_loop_ndcg=[0.406376, 0.406109, 0.405866] watch_ndcg=0.405866 alpha=0.20665 anchor_scale=0.77107 lr=0.00117871 seconds=60.29
+    epoch=6 train_loss=2.04291 listnet_kl=3.45147 lambda_ndcg10=0.634086 watch_loop_ndcg=[0.401243, 0.40185, 0.401612] watch_ndcg=0.401612 alpha=0.22283 anchor_scale=0.76626 lr=0.00115527 seconds=55.77
+    epoch=7 train_loss=2.02256 listnet_kl=3.42493 lambda_ndcg10=0.620247 watch_loop_ndcg=[0.397139, 0.398216, 0.397931] watch_ndcg=0.397931 alpha=0.24483 anchor_scale=0.7569 lr=0.00112367 seconds=60.69
+    epoch=8 train_loss=1.99783 listnet_kl=3.38844 lambda_ndcg10=0.606781 watch_loop_ndcg=[0.393155, 0.396165, 0.397118] watch_ndcg=0.397118 alpha=0.27475 anchor_scale=0.7426 lr=0.0010844 seconds=55.24
+  held_loop_ndcg=[0.405224, 0.405051, 0.405078]
+  held_expert_usage=[0.2475, 0.2421, 0.2521, 0.2583]
+
+fold 1: excluded=[1] fit_folds=[0, 2, 3, 4] fit_feeds=8747 watch_feeds=2187 held_feeds=2814 optimizer_steps=2190 seconds=555.98
+  seed 1110: epochs_run=6 best_epoch=2 best_watch_ndcg=0.400725 optimizer_steps=2190
+    epoch=1 train_loss=2.08102 listnet_kl=3.48477 lambda_ndcg10=0.677469 watch_loop_ndcg=[0.396837, 0.398054, 0.398852] watch_ndcg=0.398852 alpha=0.21455 anchor_scale=0.8344 lr=0.000468258 seconds=48.36
+    epoch=2 train_loss=2.06695 listnet_kl=3.47397 lambda_ndcg10=0.660257 watch_loop_ndcg=[0.400256, 0.400514, 0.400725] watch_ndcg=0.400725 alpha=0.21071 anchor_scale=0.81965 lr=0.000875401 seconds=49.2
+    epoch=3 train_loss=2.06262 listnet_kl=3.47086 lambda_ndcg10=0.654197 watch_loop_ndcg=[0.401463, 0.400416, 0.400386] watch_ndcg=0.400386 alpha=0.19961 anchor_scale=0.79418 lr=0.00119982 seconds=54.39
+    epoch=4 train_loss=2.0566 listnet_kl=3.46838 lambda_ndcg10=0.64433 watch_loop_ndcg=[0.399616, 0.400738, 0.400403] watch_ndcg=0.400403 alpha=0.18961 anchor_scale=0.79118 lr=0.00119363 seconds=52.43
+    epoch=5 train_loss=2.04412 listnet_kl=3.44894 lambda_ndcg10=0.638766 watch_loop_ndcg=[0.395979, 0.39837, 0.398998] watch_ndcg=0.398998 alpha=0.20273 anchor_scale=0.76486 lr=0.0011787 seconds=48.22
+    epoch=6 train_loss=2.03145 listnet_kl=3.43417 lambda_ndcg10=0.628856 watch_loop_ndcg=[0.39661, 0.398515, 0.39863] watch_ndcg=0.39863 alpha=0.21174 anchor_scale=0.74418 lr=0.00115524 seconds=53.83
+  held_loop_ndcg=[0.399874, 0.399665, 0.398904]
+  held_expert_usage=[0.2522, 0.2432, 0.2548, 0.2498]
+
+fold 2: excluded=[2] fit_folds=[0, 1, 3, 4] fit_feeds=8803 watch_feeds=2201 held_feeds=2743 optimizer_steps=2202 seconds=575.26
+  seed 2119: epochs_run=6 best_epoch=2 best_watch_ndcg=0.403423 optimizer_steps=2202
+    epoch=1 train_loss=2.07755 listnet_kl=3.47708 lambda_ndcg10=0.678073 watch_loop_ndcg=[0.402303, 0.403366, 0.403324] watch_ndcg=0.403324 alpha=0.21718 anchor_scale=0.83426 lr=0.000468093 seconds=52.84
+    epoch=2 train_loss=2.0626 listnet_kl=3.46879 lambda_ndcg10=0.656535 watch_loop_ndcg=[0.40246, 0.403455, 0.403423] watch_ndcg=0.403423 alpha=0.21586 anchor_scale=0.8133 lr=0.000875078 seconds=49.83
+    epoch=3 train_loss=2.05773 listnet_kl=3.46343 lambda_ndcg10=0.651812 watch_loop_ndcg=[0.403045, 0.402602, 0.402631] watch_ndcg=0.402631 alpha=0.20808 anchor_scale=0.79688 lr=0.00119982 seconds=54.38
+    epoch=4 train_loss=2.05019 listnet_kl=3.45434 lambda_ndcg10=0.646182 watch_loop_ndcg=[0.401002, 0.401549, 0.401424] watch_ndcg=0.401424 alpha=0.20904 anchor_scale=0.78583 lr=0.00119364 seconds=50.82
+    epoch=5 train_loss=2.04124 listnet_kl=3.4445 lambda_ndcg10=0.637769 watch_loop_ndcg=[0.399259, 0.401889, 0.402971] watch_ndcg=0.402971 alpha=0.20532 anchor_scale=0.76336 lr=0.00117871 seconds=68.47
+    epoch=6 train_loss=2.02728 listnet_kl=3.42572 lambda_ndcg10=0.628524 watch_loop_ndcg=[0.398768, 0.401182, 0.401081] watch_ndcg=0.401081 alpha=0.21471 anchor_scale=0.73901 lr=0.00115527 seconds=56.52
+  held_loop_ndcg=[0.395648, 0.396114, 0.396042]
+  held_expert_usage=[0.2486, 0.2482, 0.2538, 0.2494]
+
+fold 3: excluded=[3] fit_folds=[0, 1, 2, 4] fit_feeds=8820 watch_feeds=2205 held_feeds=2721 optimizer_steps=2208 seconds=568.34
+  seed 3128: epochs_run=6 best_epoch=2 best_watch_ndcg=0.394364 optimizer_steps=2208
+    epoch=1 train_loss=2.0861 listnet_kl=3.4916 lambda_ndcg10=0.680801 watch_loop_ndcg=[0.394562, 0.394314, 0.394037] watch_ndcg=0.394037 alpha=0.21494 anchor_scale=0.83595 lr=0.000468408 seconds=59.29
+    epoch=2 train_loss=2.07402 listnet_kl=3.48603 lambda_ndcg10=0.662656 watch_loop_ndcg=[0.393961, 0.393719, 0.394364] watch_ndcg=0.394364 alpha=0.2053 anchor_scale=0.80957 lr=0.000875709 seconds=54.32
+    epoch=3 train_loss=2.06881 listnet_kl=3.48429 lambda_ndcg10=0.653765 watch_loop_ndcg=[0.391672, 0.391486, 0.391407] watch_ndcg=0.391407 alpha=0.19715 anchor_scale=0.78616 lr=0.00119982 seconds=52.66
+    epoch=4 train_loss=2.06193 listnet_kl=3.47722 lambda_ndcg10=0.646848 watch_loop_ndcg=[0.391496, 0.392908, 0.392113] watch_ndcg=0.392113 alpha=0.18478 anchor_scale=0.7695 lr=0.00119362 seconds=51.67
+    epoch=5 train_loss=2.04618 listnet_kl=3.45727 lambda_ndcg10=0.634695 watch_loop_ndcg=[0.391623, 0.392729, 0.393132] watch_ndcg=0.393132 alpha=0.20319 anchor_scale=0.75905 lr=0.00117868 seconds=53.19
+    epoch=6 train_loss=2.03393 listnet_kl=3.44146 lambda_ndcg10=0.625985 watch_loop_ndcg=[0.390141, 0.392032, 0.39231] watch_ndcg=0.39231 alpha=0.22336 anchor_scale=0.74803 lr=0.00115522 seconds=52.44
+  held_loop_ndcg=[0.406136, 0.407681, 0.408617]
+  held_expert_usage=[0.2559, 0.2438, 0.2469, 0.2534]
+
+fold 4: excluded=[4] fit_folds=[0, 1, 2, 3] fit_feeds=8796 watch_feeds=2199 held_feeds=2749 optimizer_steps=2202 seconds=571.3
+  seed 4137: epochs_run=6 best_epoch=2 best_watch_ndcg=0.41822 optimizer_steps=2202
+    epoch=1 train_loss=2.09294 listnet_kl=3.50578 lambda_ndcg10=0.680335 watch_loop_ndcg=[0.412297, 0.413055, 0.41303] watch_ndcg=0.41303 alpha=0.21553 anchor_scale=0.83187 lr=0.000468093 seconds=50.16
+    epoch=2 train_loss=2.07758 listnet_kl=3.49745 lambda_ndcg10=0.657833 watch_loop_ndcg=[0.416358, 0.417784, 0.41822] watch_ndcg=0.41822 alpha=0.21868 anchor_scale=0.8097 lr=0.000875078 seconds=50.72
+    epoch=3 train_loss=2.0739 listnet_kl=3.49657 lambda_ndcg10=0.651684 watch_loop_ndcg=[0.413625, 0.41493, 0.414848] watch_ndcg=0.414848 alpha=0.21271 anchor_scale=0.79007 lr=0.00119982 seconds=44.83
+    epoch=4 train_loss=2.0639 listnet_kl=3.48354 lambda_ndcg10=0.644289 watch_loop_ndcg=[0.414433, 0.415282, 0.416234] watch_ndcg=0.416234 alpha=0.2192 anchor_scale=0.78479 lr=0.00119364 seconds=59.64
+    epoch=5 train_loss=2.04975 listnet_kl=3.46606 lambda_ndcg10=0.633397 watch_loop_ndcg=[0.411877, 0.413494, 0.413963] watch_ndcg=0.413963 alpha=0.23311 anchor_scale=0.7625 lr=0.00117871 seconds=66.79
+    epoch=6 train_loss=2.0315 listnet_kl=3.43881 lambda_ndcg10=0.624108 watch_loop_ndcg=[0.411334, 0.413901, 0.414977] watch_ndcg=0.414977 alpha=0.24778 anchor_scale=0.7514 lr=0.00115527 seconds=67.08
+  held_loop_ndcg=[0.396747, 0.39731, 0.39784]
+  held_expert_usage=[0.2543, 0.2504, 0.2525, 0.2428]
+
+ex01_scope: fold=-1 excluded=[0, 1] fit_folds=[2, 3, 4] fit_feeds=6559 watch_feeds=1640 outer_refit_feeds=8199 val_label_rows=784785 held_feeds=6210 test_rows=0 in_dim=1006 held_loop_ndcg=[0.400092, 0.400394, 0.400608] held_expert_usage=[0.2472, 0.2528, 0.2493, 0.2507] test_expert_usage=[0.2484, 0.2524, 0.249, 0.2502] optimizer_steps=1370 seeds=[{'seed': 3128, 'best_epoch': 1, 'best_watch_ndcg': 0.40586, 'best_watch_loop_ndcg': [0.404921, 0.405439, 0.40586], 'epochs_run': 5, 'optimizer_steps': 1370, 'epoch1_train_loss': 2.091619, 'trace': [{'epoch': 1, 'train_loss': 2.091619, 'listnet_kl': 3.502301, 'lambda_ndcg10': 0.681094, 'watch_loop_ndcg': [0.404921, 0.405439, 0.40586], 'watch_ndcg': 0.40586, 'alpha': 0.21394, 'anchor_scale': 0.83559, 'lr': 0.00046873533246414597, 'seconds': 54.66}, {'epoch': 2, 'train_loss': 2.083826, 'listnet_kl': 3.50351, 'lambda_ndcg10': 0.665027, 'watch_loop_ndcg': [0.405766, 0.40545, 0.405599], 'watch_ndcg': 0.405599, 'alpha': 0.20628, 'anchor_scale': 0.81847, 'lr': 0.0008759843546284223, 'seconds': 50.74}, {'epoch': 3, 'train_loss': 2.085508, 'listnet_kl': 3.504242, 'lambda_ndcg10': 0.667523, 'watch_loop_ndcg': [0.403654, 0.402375, 0.402203], 'watch_ndcg': 0.402203, 'alpha': 0.17891, 'anchor_scale': 0.80043, 'lr': 0.001199821548601299, 'seconds': 39.56}, {'epoch': 4, 'train_loss': 2.080509, 'listnet_kl': 3.499833, 'lambda_ndcg10': 0.66134, 'watch_loop_ndcg': [0.404768, 0.404625, 0.404268], 'watch_ndcg': 0.404268, 'alpha': 0.17185, 'anchor_scale': 0.78917, 'lr': 0.001193626206571197, 'seconds': 32.27}, {'epoch': 5, 'train_loss': 2.077434, 'listnet_kl': 3.494644, 'lambda_ndcg10': 0.660397, 'watch_loop_ndcg': [0.406969, 0.40616, 0.405655], 'watch_ndcg': 0.405655, 'alpha': 0.17288, 'anchor_scale': 0.77719, 'lr': 0.0011786829975742469, 'seconds': 32.95}]}] seconds=369.98
+full_refit: manifest=fullrefit_manifest.json manifest_sha256=2e79f1fabf75dbf402131abe7452d517ff81da676250f83c2c49b46b025df720 fullrefit_file=test_scores_fullrefit.npz fullrefit_sha256=4d66952bb81293a90be1e7ca7495591376126cea66ac3b957b689eaaf575a3d9 blend50_file=test_scores_blend50.npz blend50_sha256=1ec3844647ad7ac818072f8c08b57d6390bb92d4b035b0ca717e40fed464b851 r_z_cv_vs_fullrefit_latest=0.985656 fit_feeds=13741 val_label_rows=1317291 fullrefit_day2_weight=1 val_ts_mid=1790154048 fullrefit_day0_feeds=7186 fullrefit_day2_feeds=6555
+summary: {"Stage1": {"A_disjoint": 0.3981912708241323, "diff92": 0.3844346571552325, "short": 0.527242874409616, "long": 0.32491130798403495, "unseen": 0.40058435476502896}, "S20": {"A_disjoint": 0.40103716655854216, "diff92": 0.3879266451261747, "short": 0.5322420801138708, "long": 0.3265344798607835, "unseen": 0.3996188611993213}, "delta_vs_Stage1": {"A_disjoint": 0.002845895734409899, "diff92": 0.0034919879709421646, "short": 0.004999205704254614, "long": 0.0016231718767485068, "unseen": -0.0009654935657077131}, "per_loop_A_disjoint": {"loop1": 0.4005562792091612, "loop2": 0.4009378152402933, "loop3": 0.40103716655854216}, "per_loop_delta_vs_Stage1": {"loop1": 0.0023650083850289866, "loop2": 0.002746544416161091, "loop3": 0.002845895734409899}, "loop3_minus_loop1_A_disjoint": 0.000481}
+seconds=3849.25
